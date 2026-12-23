@@ -1,0 +1,32 @@
+import SwiftUI
+
+enum AppTheme {
+    /// Header / brand slate-navy (`#0f172a`)
+    static let navy = Color(red: 15/255, green: 23/255, blue: 42/255)
+    /// Primary accent blue (`#2563eb`)
+    static let primary = Color(red: 37/255, green: 99/255, blue: 235/255)
+    /// Increase green (`#15803d`)
+    static let increase = Color(red: 21/255, green: 128/255, blue: 61/255)
+    /// Decrease red (`#b91c1c`)
+    static let decrease = Color(red: 185/255, green: 28/255, blue: 28/255)
+    /// Amber hint (`#b45309`)
+    static let hint = Color(red: 180/255, green: 83/255, blue: 9/255)
+    /// Subtle grouped page background (`#eef2f6`)
+    static let background = Color(red: 238/255, green: 242/255, blue: 246/255)
+    /// Card background (`#ffffff`)
+    static let cardBackground = Color.white
+    /// Result panel background (`#f8fafc`)
+    static let resultBackground = Color(red: 248/255, green: 250/255, blue: 252/255)
+    /// Subtle border (`#e2e8f0`)
+    static let border = Color(red: 226/255, green: 232/255, blue: 240/255)
+    /// Input border (`#cbd5e1`)
+    static let inputBorder = Color(red: 203/255, green: 213/255, blue: 225/255)
+    /// Primary text (`#1e293b`)
+    static let textPrimary = Color(red: 30/255, green: 41/255, blue: 59/255)
+    /// Secondary muted text (`#64748b`)
+    static let textSecondary = Color(red: 100/255, green: 116/255, blue: 139/255)
+    /// Clear button background (`#f1f5f9`)
+    static let clearBackground = Color(red: 241/255, green: 245/255, blue: 249/255)
+    /// Subtle destructive border (`#fca5a5`)
+    static let destructiveBorder = Color(red: 252/255, green: 165/255, blue: 165/255)
+}
